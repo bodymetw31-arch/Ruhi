@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سوسو</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="interaction-overlay">
+        <h2>اضغط هنا للبدء 🎇</h2>
+        <p style="margin-top: 10px; opacity: 0.8;">Click to start</p>
+    </div>
+
+    <audio id="audio-countdown" loop>
+        <source src="./audio 1.m4a" type="audio/mpeg">
+    </audio>
+    <audio id="audio-celebration">
+        <source src="saad.m4a" type="audio/mpeg">
+    </audio>
+
+    <div id="loader">
+        <div class="stage1-shapes">
+            <div class="shape"></div><div class="shape"></div><div class="shape"></div>
+            <div class="shape"></div><div class="shape"></div><div class="shape"></div>
+        </div>
+        <div class="heart-loader"></div>
+        <div class="custom-label">Happy New Year</div>
+        <div id="timer">
+            <div class="time-unit"><span id="days" class="time-value">00</span><span class="time-label">DAYS</span></div>
+            <div class="time-unit"><span id="hours" class="time-value">00</span><span class="time-label">HOURS</span></div>
+            <div class="time-unit"><span id="minutes" class="time-value">00</span><span class="time-label">MINUTES</span></div>
+            <div class="time-unit"><span id="seconds" class="time-value">00</span><span class="time-label">SECONDS</span></div>
+        </div>
+    </div>
+
+    <div id="main-content">
+        <div class="falling-shapes">
+            <div class="snowflake">❄</div><div class="snowflake">❅</div><div class="snowflake">❆</div>
+            <div class="snowflake">❄</div><div class="snowflake">❅</div><div class="snowflake">❆</div>
+            <div class="snowflake">❄</div><div class="snowflake">❅</div><div class="snowflake">❆</div>
+            <div class="snowflake">❄</div><div class="snowflake">❅</div><div class="snowflake">❆</div>
+        </div>
+        
+        <div class="text-container">
+            <h1>كل سنه وانتِ طيبه يا سوسو</h1>
+            <p>
+                وعقبال سنين كتير وتحققي كل الي نفسك فيه ونفضل دايما حايب واخوات فضهر بعض كل عام وانتِ أحلي واجمل وأرق بنت عرفتها بحياتي الله يجعل كل ايامك حلوه زي ضحكتك ولمعة عيونك
+                🫶🏻
+            </p>
+            <p>
+                بحبك والله وانتِ عارفه كده كويس🫶🏻
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
